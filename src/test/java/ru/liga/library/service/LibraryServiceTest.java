@@ -1,10 +1,10 @@
-package ru.liga.service;
+package ru.liga.library.service;
 
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
-import ru.liga.model.AudioBook;
-import ru.liga.model.Author;
-import ru.liga.repository.LibraryRepository;
+import ru.liga.library.model.AudioBook;
+import ru.liga.library.model.Author;
+import ru.liga.library.repository.LibraryRepository;
 
 import java.math.BigDecimal;
 import java.math.RoundingMode;

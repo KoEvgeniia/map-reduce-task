@@ -1,11 +1,11 @@
-package ru.liga.repository;
+package ru.liga.library.repository;
 
-import ru.liga.model.AudioBook;
+import ru.liga.library.model.AudioBook;
 
 import java.util.ArrayList;
 import java.util.List;
 
-public class LibraryRepositoryImpl implements LibraryRepository{
+public class LibraryRepositoryImpl implements LibraryRepository {
 
     private final List<AudioBook> db;
 

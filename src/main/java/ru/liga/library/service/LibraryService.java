@@ -1,6 +1,6 @@
-package ru.liga.service;
+package ru.liga.library.service;
 
-import ru.liga.repository.LibraryRepository;
+import ru.liga.library.repository.LibraryRepository;
 
 import java.math.BigDecimal;
 

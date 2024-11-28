@@ -1,4 +1,4 @@
-package ru.liga.model;
+package ru.liga.library.model;
 
 import java.math.BigDecimal;
 import java.time.Duration;
